@@ -6,6 +6,6 @@ def index():
     return render_template('index.html')
 @app.route('/register')
 def register():
-    return render_template('register.html')
+    return render_template('register.html')# Технічний коментар для перевірки
 if __name__ == '__main__':
     app.run(debug=True)
